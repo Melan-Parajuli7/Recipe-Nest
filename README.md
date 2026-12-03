@@ -251,4 +251,3 @@ found that there are major issues
 
 Work is under process from today 
 // -- Soon update will be done in the app --//
-
