@@ -1,4 +1,4 @@
-# 🍽️ RecipeNest
+# 🍽️ Recipe-Nest
 
 **RecipeNest** is a full-stack recipe sharing web application where food lovers can discover, create, save, and manage recipes. With a clean dark-themed UI and an intuitive navigation system, RecipeNest makes it easy for anyone to share their culinary creations with the world. The platform also includes a dedicated **Admin Portal** for managing users, recipes, and comments.
 
